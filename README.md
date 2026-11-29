@@ -1,12 +1,25 @@
-# Gothic Remake Save Explorer
+<!-- header:start -->
+<h1 align="center">Gothic Remake Save Explorer</h1>
 
-<!-- posters:start -->
 <p align="center">
-  <img src="docs/posters/windows.png" alt="Gothic Remake Save Explorer – Windows" width="460">
+  <a href="https://redzikowski.com/portfolio/gothic-save-explorer"><img src="docs/readme/icon.png" alt="Gothic Remake Save Explorer" width="128" height="128"></a>
 </p>
 
-<p align="center"><a href="https://redzikowski.com/portfolio/gothic-save-explorer">redzikowski.com/portfolio/gothic-save-explorer</a></p>
-<!-- posters:end -->
+<p align="center">
+  <strong>Otwiera zapisy Gothic 1 Remake i pokazuje cały stan gry – postać, ekwipunek, zadania, NPC i reputację – a w trybie edytora pozwala go bezpiecznie zmienić.</strong><br>
+  <em>Opens Gothic 1 Remake saves and shows the whole game state – character, inventory, quests, NPCs and reputation – and lets you change it safely in editor mode.</em>
+</p>
+
+<p align="center">
+  <a href="https://redzikowski.com/portfolio/gothic-save-explorer"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/gothic-remake-save-explorer?label=download&color=fe7d37&filter=v*"></a>
+  <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <img alt="Windows 10+" src="https://img.shields.io/badge/Windows-10%2B-0078D4">
+</p>
+
+<p align="center">
+  <img src="docs/readme/screenshot-1.webp" alt="Eksplorator zapisów z najnowszym zapisem i podsumowaniem postaci" width="860">
+</p>
+<!-- header:end -->
 
 Nieoficjalny, lokalny eksplorator zapisów dla **Gothic 1 Remake**. Automatycznie wykrywa katalog zapisów, wyciąga z nich możliwie pełny obraz stanu gry i pokazuje go w czytelnym, dwujęzycznym (PL/EN) interfejsie — bez modyfikowania oryginalnych plików. Osobny tryb edytora pozwala świadomie zmieniać dane, ale zawsze na kopii, dokładanej jako nowy slot zapisu.
 
@@ -53,3 +66,13 @@ Tryb edytora nigdy nie modyfikuje oryginalnego pliku — pracuje na tymczasowej 
 ## Licencja
 
 [MIT](LICENSE)
+
+## Plakaty
+
+<!-- posters:start -->
+<p align="center">
+  <img src="docs/posters/windows.png" alt="Gothic Remake Save Explorer – Windows" width="460">
+</p>
+
+<p align="center"><a href="https://redzikowski.com/portfolio/gothic-save-explorer">redzikowski.com/portfolio/gothic-save-explorer</a></p>
+<!-- posters:end -->

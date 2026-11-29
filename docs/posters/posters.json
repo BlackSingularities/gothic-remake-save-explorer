@@ -31,7 +31,34 @@
         "polskie nazwy z gry",
         "interfejs PL i EN"
       ],
-      "meta": "Windows 10 i 11"
+      "meta": "Windows 10 i 11",
+      "en": {
+        "file": "windows-en.png",
+        "title": "The whole game state *at your fingertips*",
+        "lead": "Character, inventory, quests, NPCs and reputation from Gothic 1 Remake saves – and safe changes in editor mode.",
+        "features": [
+          "live change preview",
+          "save comparison",
+          "edits always go to a new slot",
+          "in-game names",
+          "PL and EN interface"
+        ],
+        "meta": "Windows 10 and 11",
+        "shots": [
+          {
+            "caption": "Save explorer"
+          },
+          {
+            "caption": "Character"
+          },
+          {
+            "caption": "Inventory"
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "en": {
+    "label": "game save browser and editor"
+  }
 }
